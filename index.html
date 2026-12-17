@@ -1,0 +1,31 @@
+
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#f6f6f4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Cours">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>Cours</title>
+</head>
+<body>
+<div id="app">
+<header class="bar">
+<button id="back" class="round hidden" type="button" aria-label="Retour">‹</button>
+<div id="heading">Mes cours</div>
+<button id="settings" class="round" type="button" aria-label="Réglages">⚙</button>
+</header>
+<main id="view"></main>
+<input id="pick" type="file" accept="image/*,application/pdf" multiple hidden>
+<input id="camera" type="file" accept="image/*" capture="environment" multiple hidden>
+<input id="restore" type="file" accept="application/json" hidden>
+<div id="toast"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
